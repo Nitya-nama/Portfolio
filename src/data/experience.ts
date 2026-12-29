@@ -35,7 +35,7 @@ export const experience: ExperienceItem[] = [
   {
     period: "Mar — Apr 2025",
     role: "Data Analyst Associate",
-    company: "Excelerate", Remote,
+    company: "Excelerate, Remote",
     bullets: [
       "Designed interactive Power BI and Looker Studio dashboards, enabling stakeholders to monitor KPIs and improving reporting visibility by 35%.",
       "Optimised complex SQL queries and normalised data models in MySQL, reducing report generation time by 40%.",
