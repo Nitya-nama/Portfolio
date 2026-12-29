@@ -2,7 +2,7 @@
 
 A modern and responsive portfolio showcasing my work in **Artificial Intelligence, Data Science, Machine Learning, and Full-Stack Development**.
 
-🌐 **Live Website:** https://nitya.dpdns.org/
+🌐 **Live Website:** https://nitya-nama.github.io/Portfolio/
 
 ---
 
