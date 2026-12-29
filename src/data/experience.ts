@@ -11,7 +11,7 @@ export const experience: ExperienceItem[] = [
   {
     period: "Jan — May 2026",
     role: "Data Science Intern",
-    company: "QSpiders (a unit of Test Yantra Software Solutions Ltd.), Bengaluru",
+    company: "QSpiders (a unit of Test Yantra Software Solutions Ltd.), Bengaluru, India",
     bullets: [
       "Conducted exploratory data analysis and data cleaning across structured datasets, identifying patterns that improved downstream model performance.",
       "Built and evaluated machine learning models in Python using Scikit-learn, engineering features that measurably improved model performance.",
@@ -23,7 +23,7 @@ export const experience: ExperienceItem[] = [
   {
     period: "Feb — Mar 2025",
     role: "AI/ML Intern",
-    company: "Happy Inbox, Bengaluru",
+    company: "Happy Inbox, Bengaluru, India",
     bullets: [
       "Engineered supervised machine learning models on 20,000+ user interaction logs using Scikit-learn, improving recommendation accuracy by 65%.",
       "Automated data preprocessing and feature engineering pipelines with Pandas and NumPy, reducing model training time by 40%.",
@@ -35,7 +35,7 @@ export const experience: ExperienceItem[] = [
   {
     period: "Mar — Apr 2025",
     role: "Data Analyst Associate",
-    company: "Excelerate",
+    company: "Excelerate", Remote,
     bullets: [
       "Designed interactive Power BI and Looker Studio dashboards, enabling stakeholders to monitor KPIs and improving reporting visibility by 35%.",
       "Optimised complex SQL queries and normalised data models in MySQL, reducing report generation time by 40%.",
