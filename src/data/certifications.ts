@@ -9,6 +9,7 @@ export interface Certification {
   credentialUrl: string | null;
 }
 
+const BASE = import.meta.env.BASE_URL;
 
 export const certifications: Certification[] = [
   {
@@ -19,7 +20,7 @@ export const certifications: Certification[] = [
     completed: true,
     date: "Dec 2025",
     status: "Completed",
-    credentialUrl: "/certificates/microsoft-ai-ml-engineering.pdf",
+    credentialUrl: `${BASE}certificates/MICROSOFT_AI_ML.jpeg`,
   },
   {
     id: "stanford-ml-specialization",
@@ -29,7 +30,7 @@ export const certifications: Certification[] = [
     completed: true,
     date: "Jul 2025",
     status: "Completed",
-    credentialUrl: "/certificates/stanford-ml-specialization.pdf",
+    credentialUrl: `${BASE}certificates/STANFORD_ML.jpeg`,
   },
   {
     id: "google-cloud-generative-ai",
@@ -39,7 +40,7 @@ export const certifications: Certification[] = [
     completed: true,
     date: "Feb 2025",
     status: "Completed",
-    credentialUrl: "/certificates/google-cloud-generative-ai.pdf",
+    credentialUrl: `${BASE}certificates/GOOGLEGENAI.png`,
   },
   {
     id: "python-for-data-science",
@@ -49,7 +50,37 @@ export const certifications: Certification[] = [
     completed: true,
     date: "Mar 2025",
     status: "Completed",
-    credentialUrl: "/certificates/python-for-data-science.pdf",
+    credentialUrl: `${BASE}certificates/SkillIndia.png`,
+  },
+  {
+    id: "excelerate-data-analytics",
+    title: "Excelerate Certificate",
+    issuer: "Excelerate",
+    category: "Data Analytics",
+    completed: true,
+    date: null,
+    status: "Completed",
+    credentialUrl: `${BASE}certificates/Excelerate.png`,
+  },
+  {
+    id: "qspiders-certificate",
+    title: "QSpiders Certificate",
+    issuer: "QSpiders",
+    category: "Data Science",
+    completed: true,
+    date: null,
+    status: "Completed",
+    credentialUrl: `${BASE}certificates/QSPIDERS.png`,
+  },
+  {
+    id: "happyinbox-certificate",
+    title: "HappyInbox Certificate",
+    issuer: "HappyInbox",
+    category: "General",
+    completed: true,
+    date: null,
+    status: "Completed",
+    credentialUrl: `${BASE}certificates/happyinbox.png`,
   },
   {
     id: "microsoft-power-bi-professional",
