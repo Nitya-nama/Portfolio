@@ -2,7 +2,7 @@ export const site = {
   name: "Nitya Nama",
   title: "Data Scientist & Machine Learning Engineer",
   subtitle: "MSc Data Science with Machine Learning, University of Hertfordshire",
-  location: "Hatfield, United Kingdom",
+  location: "London, United Kingdom",
   summary:
     "Data scientist focused on building and shipping machine learning systems end to end — from exploratory analysis and feature engineering to production-ready APIs and BI dashboards. Currently seeking Placement Year, Data Science and Machine Learning Engineering roles in the UK.",
   email: "nityanama101@gmail.com",
