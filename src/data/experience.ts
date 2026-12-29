@@ -23,7 +23,7 @@ export const experience: ExperienceItem[] = [
   {
     period: "Feb — Mar 2025",
     role: "AI/ML Intern",
-    company: "Happy Inbox",
+    company: "Happy Inbox, Bengaluru",
     bullets: [
       "Engineered supervised machine learning models on 20,000+ user interaction logs using Scikit-learn, improving recommendation accuracy by 65%.",
       "Automated data preprocessing and feature engineering pipelines with Pandas and NumPy, reducing model training time by 40%.",
